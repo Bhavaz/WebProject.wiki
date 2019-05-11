@@ -1,7 +1,7 @@
-## Kranthi Kiran Reddy Vanga
-Bhavaz Akula
-Gowtham Varma Vegesna 
-Md Usman Gani Syed
+### Kranthi Kiran Reddy Vanga
+###Bhavaz Akula
+### Gowtham Varma Vegesna 
+### Md Usman Gani Syed
 
 
 ## We have designed a simple Chat Application built on Angular. It maintains privacy and helps you to chat anonymously with your alias names.
