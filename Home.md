@@ -12,6 +12,11 @@
 
 ### So all the user detail are stored in cloud.mongodb.
 ![mon](https://github.com/gowtham304/Web-Programming/blob/master/project%20documentation/mongodb.jpeg)
+### server 1 and 2
+![s](https://github.com/gowtham304/Web-Programming/blob/master/project%20documentation/active%20user%20server1.png)
+![s](https://github.com/gowtham304/Web-Programming/blob/master/project%20documentation/active%20user%20server2.png)
+![s](https://github.com/gowtham304/Web-Programming/blob/master/project%20documentation/server1.png)
+![s](https://github.com/gowtham304/Web-Programming/blob/master/project%20documentation/server2.png)
 
 ## codes
 
