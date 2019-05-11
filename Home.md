@@ -3,7 +3,7 @@
 ![reg](https://github.com/gowtham304/Web-Programming/blob/master/project%20documentation/reg.jpeg)
 ![reg cra](https://github.com/gowtham304/Web-Programming/blob/master/project%20documentation/reg%20credentials.jpeg)
 
-### Once registered, They can login with ther credentials.
+### Once registered, They can loginin with there credentials.
 ![login](https://github.com/gowtham304/Web-Programming/blob/master/project%20documentation/login.jpeg)
 ![login cre](https://github.com/gowtham304/Web-Programming/blob/master/project%20documentation/login%20with%20credentials.jpeg)
 
